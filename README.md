@@ -1,18 +1,32 @@
 # UPSC Current Affairs Tracker
 
-A project to track, organise and revise current affairs for UPSC preparation.
+A clean, mobile-friendly website to revise daily UPSC current affairs — updated every day at 6pm IST.
+
+Built by [Faheed Baba Shaik](https://github.com/faheed20) · Hyderabad, India · UPSC CSE aspirant
 
 ## Features
 
-- Record daily current affairs topics
-- Organise topics by subject and theme
-- Mark topics for revision
-- Review important issues before Prelims and Mains
+- **Daily topic cards** — International, National, Andhra Pradesh & Telangana
+- Each card: what happened, **Remember this**, Prelims fact, Mains angle, priority, source link
+- **Revision tracking** — Not revised / Revised / Confident, saved in your browser, with progress stats
+- **Filters & search** — by region, subject, pending-only
+- **Prelims practice** — tap to reveal answers
+- **Possible Mains questions** — GS-II / GS-III
+- Works on **Android, iPhone, tablet and computer**
 
-## Purpose
+## Run it
 
-To make current affairs preparation consistent, searchable and easy to revise.
+Open `index.html` in any browser. No build step — vanilla HTML/CSS/JavaScript.
 
-## Status
+```bash
+python3 -m http.server 8000
+# then visit http://localhost:8000
+```
 
-Project in development.
+## Updating daily
+
+Add new topics at the top of the `TOPICS` array in `app.js` (newest first), and refresh `PRELIMS` / `MAINS`.
+
+## Sources
+
+Official sources first (PIB, government, international organisations), supplemented by reputable news outlets. Every card links its source; allegations and projections are labelled as such.
